@@ -9,24 +9,24 @@
 class Callrx < Formula
   desc "Beautiful amateur radio callsign lookup for the terminal"
   homepage "https://github.com/binarynoir/callrx"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/binarynoir/callrx/releases/download/v0.10.0/callrx-v0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "afe9dead23a1cc25ad735bfeee808202d7f2b1d60f7db6338a5a85c67a537d60"
+      url "https://github.com/binarynoir/callrx/releases/download/v0.10.1/callrx-v0.10.1-aarch64-apple-darwin.tar.gz"
+      sha256 "1027147f54b4bf74d8b5f784903cfb2e766ae55ceccd7bcc781ae77836cc8001"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/binarynoir/callrx/releases/download/v0.10.0/callrx-v0.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ffd2bce3388b089a3609eb27eea6aad805bb8d42e3e6e647d6f1168cf018da48"
+      url "https://github.com/binarynoir/callrx/releases/download/v0.10.1/callrx-v0.10.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2fe5007ead9bc26ef88f3aca1641659833bf37f713ef0e065320d55a0deb79ef"
     end
     on_intel do
-      url "https://github.com/binarynoir/callrx/releases/download/v0.10.0/callrx-v0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fe68f3e36a27b57a125b917acc6b7e24375aa22f492b5f52ddd27282ed4df855"
+      url "https://github.com/binarynoir/callrx/releases/download/v0.10.1/callrx-v0.10.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "48479a6fef3c69204e1c348cda2c801afca77d8c966f7af26d39541374fe850b"
     end
   end
 
